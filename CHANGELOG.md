@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.1 - 2026-12-05
+
+- Added `brag-output/` to `.gitignore`
+- Updated `README.md` with installation instructions and live demo link
+- Added `docs/demo.gif` demo animation
+
 ## 1.0.0 - 2026-12-05
 
 - Initial public repository release.

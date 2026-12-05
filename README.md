@@ -8,6 +8,42 @@ A free, open-source **AI agent skill for Docker image size optimization, faster 
 
 > Built by **Kalpraj Solutions**. Free to use under the MIT License.
 
+> **Demo:**
+> [![Demo](docs/demo.gif)](https://github.com/kalprajsolutions/docker-image-optimization-skill/tree/main/work/render.html)
+
+## Install
+
+### Quick install (recommended)
+
+```bash
+npx skills add kalprajsolutions/docker-image-optimization-skill
+```
+
+### Quick install (global)
+
+```bash
+npx skills add kalprajsolutions/docker-image-optimization-skill -g
+```
+
+### Quick install (specific agent)
+
+```bash
+npx skills add kalprajsolutions/docker-image-optimization-skill --agent claude-code
+```
+
+### Manual install
+
+Add this repository as a skill in your agent's skills directory:
+
+```bash
+git clone https://github.com/kalprajsolutions/docker-image-optimization-skill.git ~/.agent-skills/docker-image-optimization
+```
+
+Then point your agent at the skill directory. The entry point is `SKILL.md`.
+
+> **Live demo:** <!-- TODO: add a Codespaces link (https://codespaces.new/kalprajsolutions/docker-image-optimization-skill) or a hosted playground URL -->
+> Try it in a browser: [Open in Codespaces](https://codespaces.new/kalprajsolutions/docker-image-optimization-skill)
+
 ## What this skill helps agents do
 
 - Reduce Docker image size by separating build tools from runtime dependencies with multi-stage builds.
