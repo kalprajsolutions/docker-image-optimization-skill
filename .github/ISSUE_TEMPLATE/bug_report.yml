@@ -1,0 +1,30 @@
+name: Bug report
+description: Report an incorrect instruction, broken example, or repository problem.
+title: "[Bug]: "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: "Remove credentials, private URLs, and sensitive logs before submitting."
+  - type: input
+    id: file
+    attributes:
+      label: Affected file or section
+      placeholder: "SKILL.md, references/dockerfile-patterns.md, ..."
+    validations:
+      required: true
+  - type: textarea
+    id: issue
+    attributes:
+      label: What is incorrect or broken?
+      description: Include the expected behavior and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Reproduction details
+      description: Include Docker version, builder, target platform, and sanitized commands/logs when relevant.
+    validations:
+      required: false

@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this skill in research or other work, please cite the repository."
+title: "Docker Image Optimization Skill"
+type: software
+abstract: "A portable AI agent skill for Docker image size optimization, build cache efficiency, secure multi-stage builds, and production Dockerfile validation."
+authors:
+  - name: "Kalpraj Solutions"
+license: MIT
+version: 1.0.0
+date-released: 2026-12-05
+repository-code: "https://github.com/kalprajsolutions/docker-image-optimization-skill"
+url: "https://github.com/kalprajsolutions/docker-image-optimization-skill"
+keywords:
+  - Docker
+  - Dockerfile
+  - containerization
+  - image optimization
+  - build cache
+  - Agent Skills

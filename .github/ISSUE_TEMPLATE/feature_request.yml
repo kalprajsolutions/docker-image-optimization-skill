@@ -1,0 +1,27 @@
+name: Feature request
+description: Suggest a useful improvement to the skill, examples, or documentation.
+title: "[Feature]: "
+labels:
+  - enhancement
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem to solve
+      description: What task or gap would this improve for an AI agent or developer?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed change
+      description: Describe the guidance, example, or validation you would add.
+    validations:
+      required: true
+  - type: textarea
+    id: compatibility
+    attributes:
+      label: Compatibility and evidence
+      description: Include language/runtime details and links to authoritative documentation where useful.
+    validations:
+      required: false
